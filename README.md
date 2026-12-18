@@ -71,6 +71,11 @@ SpendSplit/
 │       ├── features/        # Özellik bazlı ekran ve bileşenler
 │       ├── services/        # Backend API istekleri
 │       └── styles/          # Stil dosyaları
-├── docker-compose.yml       # Yerel geliştirme servisleri
+├── data/                    # Yerel dosyalar (fiş görselleri Git dışında tutulur)`n├── docs/                    # Proje dokümanları`n├── docker-compose.yml       # Yerel geliştirme servisleri
 ├── README.md
 └── .gitignore
+
+## 📁 Dosya saklama
+
+Yerel geliştirmede fiş görselleri data/receipts/ altında tutulabilir. Bu dizindeki yüklenen dosyalar .gitignore ile GitHub dışında bırakılır. PDF raporları indirme isteği sırasında üretilir; kalıcı saklama gerektirmez. Proje notları ve diyagramlar docs/ altında tutulur.
+

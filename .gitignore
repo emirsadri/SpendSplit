@@ -17,3 +17,7 @@ dist/
 # Operating system
 .DS_Store
 Thumbs.db
+# User-uploaded receipt files (keep directory placeholder tracked)
+data/receipts/*
+!data/receipts/.gitkeep
+
