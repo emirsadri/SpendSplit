@@ -1,3 +1,7 @@
 spring:
   application:
     name: spendsplit-backend
+  datasource:
+    url: jdbc:postgresql://localhost:5432/spendsplit
+    username: postgres
+    password: ${DB_PASSWORD}
